@@ -26,4 +26,4 @@
 Get the latest compiled binaries and release notes for your operating system directly from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                              
+                               
